@@ -21,11 +21,191 @@ header {
 }
 
 .banner-content {
-
+    max-width: 800px;
+    padding: 2rem 1rem;
 }
 
 .banner h1 {
-    font-size: 2rem;
+    font-size: 2.5rem;
     margin-bottom: 1rem;
     text-shadow: 2px 2px 4px purple;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 1.5rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+nav a {
+    color: #d8b4fe;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid #7c3aed;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #7c3aed;
+    color: white;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.categoria {
+    margin-bottom: 3rem;
+}
+
+.categoria h2 {
+    color: #d8b4fe;
+    font-size: 1.6rem;
+    border-bottom: 2px solid #7c3aed;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.servico {
+    background-color: rgb(38, 32, 43);
+    border: 1px solid rgb(60, 50, 70);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.2s;
+}
+
+.servico:hover {
+    border-color: #7c3aed;
+    transform: translateY(-2px);
+}
+
+.servico.selecionado {
+    border-color: #a855f7;
+    background-color: rgb(50, 40, 60);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.3);
+}
+
+.servico h3 {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.servico p {
+    color: #aaa;
+    line-height: 1.5;
+    margin: 0 0 1rem 0;
+}
+
+.preco {
+    display: inline-block;
+    background-color: #7c3aed;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+#contato {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+#contato h2 {
+    color: #d8b4fe;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+#contato p {
+    color: #aaa;
+    margin-bottom: 1rem;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+    transition: opacity 0.3s;
+}
+
+.redes a[href*="whatsapp"] {
+    background-color: #25d366;
+}
+
+.redes a[href*="instagram"] {
+    background-color: #e1306c;
+}
+
+.redes a:hover {
+    opacity: 0.85;
+}
+
+#seletor {
+    background-color: rgb(38, 32, 43);
+    border: 2px solid #7c3aed;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    margin: 2rem 0;
+    position: sticky;
+    bottom: 1rem;
+}
+
+#seletor h3 {
+    color: white;
+    margin: 0 0 0.5rem 0;
+}
+
+#total {
+    color: #a855f7;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#seletor p:last-of-type {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+footer {
+    background-color: rgb(49, 37, 56);
+    color: #aaa;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+footer p {
+    margin: 0.3rem 0;
+}
+
+footer a {
+    color: #d8b4fe;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
 }
